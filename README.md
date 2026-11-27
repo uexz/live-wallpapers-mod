@@ -2,11 +2,11 @@
 
 Use local videos or HTML pages as your Windows desktop wallpaper. The mod runs
 inside Explorer through Windhawk and uses Direct3D 11 and Windows Media
-Foundation for video playback.
+Foundation for video playback. 
 
 ---
 
-📸 See it in Action
+## 📸 See it in Action
 ![Preview 1](previews/Cg9lrHFcFl.gif)
 
 ![Preview 2](previews/EerdVGrwSe.gif)
@@ -16,7 +16,7 @@ Foundation for video playback.
 
 https://github.com/user-attachments/assets/1edb5d7f-9e8f-4214-9802-2fe30d30c1fd
 
-## Features
+## ✨Features
 
 - **Video playback:** Hardware-accelerated rendering through Direct3D 11 and
   Windows Media Foundation. Supported files depend on the media codecs
@@ -118,6 +118,6 @@ If another application already owns a shortcut, registration may fail.
 ## Credits
 
 - **AKS HAY** — Main code design, based on [Live Video Wallpaper](https://github.com/sysakshay/wh-live-wallpaper).
-- **HHeitlager** — Wallpaper picker UI design, based on [Simple Wallpaper Switcher](https://github.com/hheitlager/windhawk-mods/tree/simple-wallpaper-switcher-v0.1.3) (MIT).
-
-Licensed under the MIT License.
+- **HHeitlager** — Classic wallpaper picker UI design, based on [Simple Wallpaper Switcher](https://github.com/hheitlager/windhawk-mods/tree/simple-wallpaper-switcher-v0.1.3) (MIT).
+- **Sarthakaksh** — Modern wallpaper picker UI design.
+- **liixini** — Ideas and features inspired by [skwd-wall](https://github.com/liixini/skwd-wall) (Linux).
